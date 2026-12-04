@@ -15,26 +15,18 @@
     line-height: 1.6;
   }
   header { text-align: center; padding: 2.6rem 1rem 1.2rem; }
-  header h1 { margin: 0; font-size: 2.1rem; letter-spacing: 0.01em; }
+  header h1 { margin: 0; font-size: 2.1rem; }
   header p { margin: 0.3rem 0 0; color: var(--soft); }
   main { max-width: 44rem; margin: 0 auto; padding: 0 1rem 3rem; }
-  section {
-    background: #fff;
-    border: 2px solid var(--line);
-    border-radius: 22px;
-    padding: 1.1rem 1.4rem;
-    margin: 1rem 0;
-  }
+  section { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 1.1rem 1.4rem; margin: 1rem 0; }
   section h2 { margin: 0 0 0.4rem; font-size: 1.15rem; }
-  ol, ul { margin: 0.3rem 0; padding-left: 1.3rem; }
-  li { margin: 0.25rem 0; }
-  .places { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.6rem; padding: 0; list-style: none; }
-  .places li { background: var(--ice); border-radius: 14px; padding: 0.55rem 0.8rem; margin: 0; }
-  .places b { display: block; }
   details { border-top: 1px dashed var(--line); padding: 0.55rem 0; }
   details:first-of-type { border-top: 0; }
   summary { cursor: pointer; font-weight: 600; }
   details p { margin: 0.4rem 0 0.2rem; }
+  .places { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.6rem; padding: 0; list-style: none; margin: 0.5rem 0 0; }
+  .places li { background: var(--ice); border-radius: 14px; padding: 0.55rem 0.8rem; }
+  .places b { display: block; }
   .mail { display: inline-block; background: var(--gold); color: #3b2a05; text-decoration: none; font-weight: 700; padding: 0.45rem 1rem; border-radius: 999px; }
   a { color: #2f6f99; }
 </style>
@@ -42,86 +34,85 @@
 <body>
 <header>
   <h1>⛄ Snow Buddies</h1>
-  <p>Getting the gang together on the ice</p>
+  <p>Help for players and grown-ups</p>
 </header>
 <main>
 
 <section>
-  <h2>The idea in one breath</h2>
-  <p>
-    Every snowball on the pond skates until it runs into something. Push one
-    with a swipe. When two meet, they freeze together and from then on skate
-    as one lump. Gather all of them into a single lump to clear the puzzle,
-    and try to land that lump on the three gold tiles.
-  </p>
-</section>
-
-<section>
-  <h2>Getting started</h2>
-  <ol>
-    <li>Tap <b>Play</b>, then a postcard on the trail map, then a puzzle.</li>
-    <li>Swipe a snowball up, down, left or right. It won't stop until a rock,
-      another snowball or the shore is in the way. Skating into open water just
-      bounces it back to where it was.</li>
-    <li>Each gold tile under the final lump is one star. Any finish opens the
-      next puzzle. All three stars is the real challenge.</li>
-    <li>Stuck? <b>Hint</b> shows a good next move, <b>Undo</b> steps back one
-      move, and <b>Restart</b> resets the board.</li>
-  </ol>
-</section>
-
-<section>
-  <h2>Nine places on the trail</h2>
-  <ul class="places">
-    <li><b>Snowy Pond</b>First slides and rocks as brakes</li>
-    <li><b>Sunrise Woods</b>Moving a frozen-together pair as a shape</li>
-    <li><b>Cosy Village</b>Lilac slush that stops anyone dead</li>
-    <li><b>Glacier Valley</b>A friend frozen in a cube, until you pull up beside him</li>
-    <li><b>Golden Lake</b>Cracked ice that turns to water after you cross it</li>
-    <li><b>Snow Fort</b>Arches only one snowball fits under</li>
-    <li><b>Mountain Trail</b>A buddy in boots, one step per swipe</li>
-    <li><b>Twinkle Square</b>Scarf twins who copy each other</li>
-    <li><b>Northern Lights</b>Two of those tricks in every puzzle</li>
-  </ul>
-  <p>Clear every puzzle in a place and its secret bonus puzzle opens.</p>
-</section>
-
-<section>
-  <h2>Little goals along the way</h2>
-  <ul>
-    <li><b>Crowns:</b> finish a puzzle each way it can end, usually with 3, 2, 1
-      and 0 stars. The win screen lists which ones you still need.</li>
-    <li><b>Hats:</b> gold stars unlock hats in the Hat Closet, all the way up to
-      a golden crown.</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Questions people ask</h2>
+  <h2>Quick answers</h2>
+  <details open>
+    <summary>How do you play?</summary>
+    <p>Swipe a snowball buddy and it slides until a rock or another buddy
+      stops it. If it slides into water it pops back to where it started.
+      Buddies that stop side by side stick together and move as one group.
+      The puzzle ends when everyone is together, with one star for each gold
+      tile the group is sitting on.</p>
+  </details>
   <details>
-    <summary>The Hint button says "Undo for hints".</summary>
-    <p>From this position the snowballs can't all meet any more. Undo a move or
-      two and the hints come back.</p>
+    <summary>We're stuck on a puzzle.</summary>
+    <p>Tap <b>Hint</b> for a good next move. If the button says
+      <b>Undo for hints</b>, the game can't find a finish from this position:
+      tap Undo until Hint comes back, or tap Restart.</p>
+  </details>
+  <details>
+    <summary>Does a puzzle need three stars to move on?</summary>
+    <p>No. Any finish opens the next puzzle, even with no stars.</p>
   </details>
   <details>
     <summary>Where are the settings?</summary>
-    <p>On the title screen, under <b>Grown-ups</b>. It asks you to tap three
-      numbers written out as words, then shows sound and music switches, a
-      break reminder, a week of play time, and Start over.</p>
+    <p>On the title screen, tap <b>Grown-ups</b>, then tap the digits that
+      match the three number words, in order. That screen has sound and music
+      switches, the break reminder, a week of play time, and Start over.</p>
   </details>
   <details>
-    <summary>How do I stop the buzzing?</summary>
-    <p>The little vibrations follow the sound-effects switch in Grown-ups.</p>
+    <summary>What does the break reminder do?</summary>
+    <p>Pick 15, 20, 30, 45 or 60 minutes (or Off). Once that much time has
+      passed in one sitting, a sleepy buddy suggests a break after the next
+      finished puzzle. A sitting starts over after about ten minutes away.</p>
   </details>
   <details>
-    <summary>We moved to a new phone and the stars are gone.</summary>
-    <p>Progress lives only inside the app on the device it was played on, so it
-      doesn't come along. See the <a href="privacy.html">privacy notes</a>.</p>
+    <summary>What does Start over clear?</summary>
+    <p>All stars, crowns and hats, so the trail begins again. Play-time
+      history and settings stay.</p>
+  </details>
+  <details>
+    <summary>How do I turn off the vibration?</summary>
+    <p>It follows the sound-effects switch in Grown-ups.</p>
+  </details>
+  <details>
+    <summary>Our stars didn't come to the new phone.</summary>
+    <p>Progress is saved only on the device it was played on. There is no
+      account or sync to bring it across. See the
+      <a href="privacy.html">privacy notes</a>.</p>
   </details>
 </section>
 
 <section>
-  <h2>Say hello</h2>
+  <h2>Stars, crowns and hats</h2>
+  <p>Gold stars add up across the game and unlock hats in the Hat Closet,
+    from a bobble hat to a golden crown. Nothing is spent. A puzzle's crown
+    is for finishing it with every star total that board allows; after three
+    stars, the finish screen shows which totals are still missing. Finishing
+    every puzzle in a place opens its secret bonus puzzle.</p>
+</section>
+
+<section>
+  <h2>The nine places</h2>
+  <ul class="places">
+    <li><b>Snowy Pond</b>First slides. Rocks and buddies make good brakes.</li>
+    <li><b>Sunrise Woods</b>Sliding a stuck-together group as one shape.</li>
+    <li><b>Cosy Village</b>Slush stops a buddy the moment it slides in.</li>
+    <li><b>Glacier Valley</b>A frozen buddy can't move until someone stops right next to him.</li>
+    <li><b>Golden Lake</b>Cracked ice turns to water once a buddy has slid across or off it.</li>
+    <li><b>Snow Fort</b>Only one buddy at a time fits under a snow arch.</li>
+    <li><b>Mountain Trail</b>A buddy in boots, and anyone stuck to him, moves one square per swipe.</li>
+    <li><b>Twinkle Square</b>Swipe one scarf twin and the other twin's group slides the same way too.</li>
+    <li><b>Northern Lights</b>Two of these in every puzzle.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Still need help?</h2>
   <p>Found a puzzle you love, or one that seems broken? Write to the maker.</p>
   <p><a class="mail" href="mailto:russlambgames@gmail.com">russlambgames@gmail.com</a></p>
 </section>
