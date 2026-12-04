@@ -3,119 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Snow Buddies — Support</title>
+<title>Snow Buddies · Help</title>
 <style>
+  :root { --ink: #24476a; --soft: #6c8aa6; --ice: #eaf6ff; --line: #c9e4f6; --gold: #f2b632; }
+  * { box-sizing: border-box; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    line-height: 1.7;
-    color: #1d3b52;
-    background: #f3f9fd;
-    max-width: 38rem;
-    margin: 0 auto;
-    padding: 2.5rem 1.25rem 4rem;
+    margin: 0;
+    font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(#bfe3f2, #f6fbff 18rem) no-repeat, #f6fbff;
+    line-height: 1.6;
   }
-  h1 { font-size: 1.6rem; color: #2f6f99; margin-bottom: 0.15rem; }
-  .sub { color: #6f8fa8; margin-top: 0; }
-  h2 { font-size: 1.05rem; color: #2f6f99; margin-top: 2rem; }
-  .zone { font-weight: 600; }
-  dl { margin: 0.8rem 0; }
-  dt { font-weight: 600; margin-top: 0.9rem; }
-  dd { margin: 0.15rem 0 0 0; }
+  header { text-align: center; padding: 2.6rem 1rem 1.2rem; }
+  header h1 { margin: 0; font-size: 2.1rem; letter-spacing: 0.01em; }
+  header p { margin: 0.3rem 0 0; color: var(--soft); }
+  main { max-width: 44rem; margin: 0 auto; padding: 0 1rem 3rem; }
+  section {
+    background: #fff;
+    border: 2px solid var(--line);
+    border-radius: 22px;
+    padding: 1.1rem 1.4rem;
+    margin: 1rem 0;
+  }
+  section h2 { margin: 0 0 0.4rem; font-size: 1.15rem; }
+  ol, ul { margin: 0.3rem 0; padding-left: 1.3rem; }
+  li { margin: 0.25rem 0; }
+  .places { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.6rem; padding: 0; list-style: none; }
+  .places li { background: var(--ice); border-radius: 14px; padding: 0.55rem 0.8rem; margin: 0; }
+  .places b { display: block; }
+  details { border-top: 1px dashed var(--line); padding: 0.55rem 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 0.4rem 0 0.2rem; }
+  .mail { display: inline-block; background: var(--gold); color: #3b2a05; text-decoration: none; font-weight: 700; padding: 0.45rem 1rem; border-radius: 999px; }
   a { color: #2f6f99; }
 </style>
 </head>
 <body>
+<header>
+  <h1>⛄ Snow Buddies</h1>
+  <p>Getting the gang together on the ice</p>
+</header>
+<main>
 
-<h1>Snow Buddies support</h1>
-<p class="sub">How to play, and answers to common questions.</p>
+<section>
+  <h2>The idea in one breath</h2>
+  <p>
+    Every snowball on the pond skates until it runs into something. Push one
+    with a swipe. When two meet, they freeze together and from then on skate
+    as one lump. Gather all of them into a single lump to clear the puzzle,
+    and try to land that lump on the three gold tiles.
+  </p>
+</section>
 
-<p>
-  Snow Buddies is a gentle sliding puzzle. Swipe a snow buddy and it slides
-  across the ice until it bumps into something. Buddies that touch stick
-  together and slide as one. Get everyone together to finish the puzzle,
-  and cover the gold stars on the way for up to three stars.
-</p>
+<section>
+  <h2>Getting started</h2>
+  <ol>
+    <li>Tap <b>Play</b>, then a postcard on the trail map, then a puzzle.</li>
+    <li>Swipe a snowball up, down, left or right. It won't stop until a rock,
+      another snowball or the shore is in the way. Skating into open water just
+      bounces it back to where it was.</li>
+    <li>Each gold tile under the final lump is one star. Any finish opens the
+      next puzzle. All three stars is the real challenge.</li>
+    <li>Stuck? <b>Hint</b> shows a good next move, <b>Undo</b> steps back one
+      move, and <b>Restart</b> resets the board.</li>
+  </ol>
+</section>
 
-<h2>How to play</h2>
-<dl>
-  <dt>Sliding</dt>
-  <dd>Swipe a buddy up, down, left or right. It keeps going until a rock,
-  another buddy or the edge stops it. Sliding into water is just a splash:
-  the buddy pops back where it was.</dd>
-  <dt>Sticking</dt>
-  <dd>Buddies that end up side by side stick together, and from then on
-  they slide as one shape.</dd>
-  <dt>Stars</dt>
-  <dd>The puzzle ends as soon as everyone is together. Each gold star tile
-  under the group is a star. Any finish opens the next puzzle; all three
-  stars usually takes some planning.</dd>
-  <dt>Hint, Undo, Restart</dt>
-  <dd>Hints are free and show the best next move. Undo takes back one
-  move, and Restart starts the puzzle again.</dd>
-</dl>
+<section>
+  <h2>Nine places on the trail</h2>
+  <ul class="places">
+    <li><b>Snowy Pond</b>First slides and rocks as brakes</li>
+    <li><b>Sunrise Woods</b>Moving a frozen-together pair as a shape</li>
+    <li><b>Cosy Village</b>Lilac slush that stops anyone dead</li>
+    <li><b>Glacier Valley</b>A friend frozen in a cube, until you pull up beside him</li>
+    <li><b>Golden Lake</b>Cracked ice that turns to water after you cross it</li>
+    <li><b>Snow Fort</b>Arches only one snowball fits under</li>
+    <li><b>Mountain Trail</b>A buddy in boots, one step per swipe</li>
+    <li><b>Twinkle Square</b>Scarf twins who copy each other</li>
+    <li><b>Northern Lights</b>Two of those tricks in every puzzle</li>
+  </ul>
+  <p>Clear every puzzle in a place and its secret bonus puzzle opens.</p>
+</section>
 
-<h2>The chapters</h2>
-<p>There are nine chapters of 16 puzzles, and each one adds something new:</p>
-<dl>
-  <dt class="zone">🧊 First Slides and Stick Together</dt>
-  <dd>Sliding, stopping against rocks and buddies, and moving a stuck group
-  as a shape.</dd>
-  <dt class="zone">💜 Slush</dt>
-  <dd>Anyone who slides into slush stops right there.</dd>
-  <dt class="zone">😴 Frozen Friends</dt>
-  <dd>A frozen buddy can't move. Stop right next to him to wake him up, and
-  he joins in.</dd>
-  <dt class="zone">💧 Cracked Ice</dt>
-  <dd>Cracked ice breaks into water after someone slides over or off it.</dd>
-  <dt class="zone">🏰 Little Arches</dt>
-  <dd>Only one buddy at a time fits under an arch.</dd>
-  <dt class="zone">👢 Boots</dt>
-  <dd>A buddy in boots takes one step at a time, and so does anyone stuck
-  to him.</dd>
-  <dt class="zone">🧣 Scarf Twins</dt>
-  <dd>Swipe one twin and the other slides the same way.</dd>
-  <dt class="zone">❄️ Big Freeze</dt>
-  <dd>Two tricks at once in every puzzle.</dd>
-</dl>
+<section>
+  <h2>Little goals along the way</h2>
+  <ul>
+    <li><b>Crowns:</b> finish a puzzle each way it can end, usually with 3, 2, 1
+      and 0 stars. The win screen lists which ones you still need.</li>
+    <li><b>Hats:</b> gold stars unlock hats in the Hat Closet, all the way up to
+      a golden crown.</li>
+  </ul>
+</section>
 
-<h2>Extras</h2>
-<dl>
-  <dt>Bonus levels</dt>
-  <dd>Finish all 16 puzzles in a chapter to open its secret bonus level.</dd>
-  <dt>Crowns</dt>
-  <dd>Finish a puzzle every way it can be finished (usually with 0, 1, 2
-  and 3 stars) to earn its crown.</dd>
-  <dt>Hats</dt>
-  <dd>Gold stars unlock hats for your buddies in the Hat Closet.</dd>
-</dl>
+<section>
+  <h2>Questions people ask</h2>
+  <details>
+    <summary>The Hint button says "Undo for hints".</summary>
+    <p>From this position the snowballs can't all meet any more. Undo a move or
+      two and the hints come back.</p>
+  </details>
+  <details>
+    <summary>Where are the settings?</summary>
+    <p>On the title screen, under <b>Grown-ups</b>. It asks you to tap three
+      numbers written out as words, then shows sound and music switches, a
+      break reminder, a week of play time, and Start over.</p>
+  </details>
+  <details>
+    <summary>How do I stop the buzzing?</summary>
+    <p>The little vibrations follow the sound-effects switch in Grown-ups.</p>
+  </details>
+  <details>
+    <summary>We moved to a new phone and the stars are gone.</summary>
+    <p>Progress lives only inside the app on the device it was played on, so it
+      doesn't come along. See the <a href="privacy.html">privacy notes</a>.</p>
+  </details>
+</section>
 
-<h2>For grown-ups</h2>
-<p>
-  The Grown-ups button on the title screen opens a parents' area behind a
-  simple check: tap three numbers that are written as words. There you'll
-  find play time for each of the last seven days, puzzles and stars,
-  sound and music switches, an optional break reminder, and Start over.
-</p>
+<section>
+  <h2>Say hello</h2>
+  <p>Found a puzzle you love, or one that seems broken? Write to the maker.</p>
+  <p><a class="mail" href="mailto:russlambgames@gmail.com">russlambgames@gmail.com</a></p>
+</section>
 
-<h2>Common questions</h2>
-<dl>
-  <dt>We're stuck on a puzzle.</dt>
-  <dd>Tap Hint for the best next move. If the Hint button says "Undo for
-  hints", the buddies can't all meet from here; undo a move or two.</dd>
-  <dt>I deleted the app and lost my progress.</dt>
-  <dd>Progress is saved only on your device (see the
-  <a href="privacy.html">privacy page</a>), so deleting the app removes
-  it.</dd>
-  <dt>Can I turn the music off?</dt>
-  <dd>Yes, in For Grown-ups. Turning sound effects off there also turns
-  off the vibration.</dd>
-</dl>
-
-<h2>Contact</h2>
-<p>
-  Bugs, ideas, and favourite puzzles are all welcome at
-  <a href="mailto:russlambgames@gmail.com">russlambgames@gmail.com</a>.
-</p>
-
+</main>
 </body>
 </html>
