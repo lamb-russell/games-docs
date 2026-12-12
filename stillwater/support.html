@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillwater Sudoku · Help</title>
+<style>
+  :root { --ink: #35473c; --soft: #6f8574; --leaf: #eef5ea; --line: #d6e6d3; --rose: #e08aa0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(#fbf1df, #f7f9f2 18rem) no-repeat, #f7f9f2;
+    line-height: 1.6;
+  }
+  header { text-align: center; padding: 2.6rem 1rem 1.2rem; }
+  header h1 { margin: 0; font-size: 2.1rem; }
+  header p { margin: 0.3rem 0 0; color: var(--soft); }
+  main { max-width: 44rem; margin: 0 auto; padding: 0 1rem 3rem; }
+  section { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 1.1rem 1.4rem; margin: 1rem 0; }
+  section h2 { margin: 0 0 0.4rem; font-size: 1.15rem; }
+  details { border-top: 1px dashed var(--line); padding: 0.55rem 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 0.4rem 0 0.2rem; }
+  .levels { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.6rem; padding: 0; list-style: none; margin: 0.5rem 0 0; }
+  .levels li { background: var(--leaf); border-radius: 14px; padding: 0.55rem 0.8rem; }
+  .levels b { display: block; }
+  .mail { display: inline-block; background: var(--rose); color: #fff; text-decoration: none; font-weight: 700; padding: 0.45rem 1rem; border-radius: 999px; }
+  a { color: #3f7a55; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🌿 Stillwater Sudoku</h1>
+  <p>Help and answers</p>
+</header>
+<main>
+
+<section>
+  <h2>Quick answers</h2>
+  <details open>
+    <summary>How do I play?</summary>
+    <p>Tap a square, then tap a number below the board. Every row, column and
+      3×3 box needs each number from 1 to 9 exactly once. The small number on
+      each button shows how many of that number are still to place.</p>
+  </details>
+  <details>
+    <summary>I'm stuck. What does Hint do?</summary>
+    <p>Hint first points to where to look, without giving the answer away.
+      Tap <b>Show me</b> and it explains the reasoning; tap <b>Place it</b> to
+      fill the square in. On harder puzzles it teaches the named techniques,
+      such as pairs and X-Wings, step by step.</p>
+  </details>
+  <details>
+    <summary>What are notes?</summary>
+    <p>Turn on <b>Notes</b> to pencil in small possibilities instead of
+      answers. <b>Fill notes</b> writes in every possibility at once, and
+      placing a number tidies the matching notes away by itself.</p>
+  </details>
+  <details>
+    <summary>Can I make a mistake I can't undo?</summary>
+    <p>No. Undo goes back as far as you like, and nothing ends the game. Under
+      <b>Show mistakes</b> in Settings you can have wrong numbers marked right
+      away, only when they clash with another number, or never.</p>
+  </details>
+  <details>
+    <summary>How do I change the scene or the sound?</summary>
+    <p>Tap <b>Themes</b> at the top. Pick a scene, then a background sound:
+      rain, waves, fireside or soft music. Each number you place plays a soft
+      note, which you can turn off in Settings.</p>
+  </details>
+  <details>
+    <summary>Is there a timer?</summary>
+    <p>It's off unless you want it. Turn it on in Settings.</p>
+  </details>
+  <details>
+    <summary>My games didn't come to my new iPad.</summary>
+    <p>Progress is saved only on the device you play on. There is no account
+      or sync to bring it across. See the <a href="privacy.html">privacy
+      notes</a>.</p>
+  </details>
+</section>
+
+<section>
+  <h2>The four levels</h2>
+  <ul class="levels">
+    <li><b>Gentle</b>Lots of numbers to start with. A relaxing warm-up.</li>
+    <li><b>Easy</b>Solvable by looking for the one place a number fits.</li>
+    <li><b>Medium</b>Needs pairs and pointing patterns. Hints teach them.</li>
+    <li><b>Hard</b>Needs X-Wings and friends, still with no guessing.</li>
+  </ul>
+  <p>Every puzzle has exactly one answer and can be solved by logic alone.
+    There's also a new daily puzzle each day.</p>
+</section>
+
+<section>
+  <h2>Still need help?</h2>
+  <p>Found a puzzle that seems wrong, or have an idea? Write to the maker.</p>
+  <p><a class="mail" href="mailto:russlambgames@gmail.com">russlambgames@gmail.com</a></p>
+</section>
+
+</main>
+</body>
+</html>
